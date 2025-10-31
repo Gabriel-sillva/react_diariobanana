@@ -1,0 +1,11 @@
+.img_fundo{
+    height: 100%;
+    width: 250px;
+    transform: rotate(90deg);
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+}
+.fundo{
+    background-color: black;
+}
